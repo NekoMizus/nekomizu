@@ -1,0 +1,34 @@
+body {
+	margin: 0;
+	background-color: #232323;
+	color: #FDFD96;
+	font-family: arial;
+}
+
+header {
+	display: flex;
+	justify-content: center;
+
+}
+
+header a#Home img {
+	height: 64px;
+	margin-right: 10px;
+}
+
+header a#Home {
+	color: #FDFD96;
+	text-decoration: none;
+	font-size: 25px;
+	font-weight: BOLD;
+	width: fit-content;
+	display: flex;
+	align-items: center;
+}
+
+main {
+	max-width: 800px;
+	width: 70%;
+	margin: auto;
+	margin-top: 50px;
+}
