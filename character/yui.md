@@ -15,7 +15,7 @@ story: Becoming My Little Sister's Cat
 :::
 
 ### Overview
-A young girl from Japan trapped in another world with her cat (unbeknownst to her, also her brother) where she joins an adventurer's guild under the beast division, a group who deals with monster and animal related problems, dragging her cat around in her backpack.
+A young girl from Japan trapped in another world with her cat (unbeknownst to her, also her brother) where she joins an adventurer's guild under the beast division, a group who deals with monster and animal related problems, dragging her cat around in her backpack. 
 
 ### Personality
 Energetic, she is never seen without her rollerblades, skirting down the road at the speed of light. Not even a dangerous passage is enough to deter her from riding them. Yui is obsessed with boys and romance. She hits on every guy and beast she comes across, only to get rejected and thrown into a blind rage.

@@ -41,3 +41,8 @@ main {
 main a:hover {
 	text-decoration: underline;
 }
+
+footer #Links {
+	display: flex;
+	justify-content: center;
+}
