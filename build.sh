@@ -15,10 +15,10 @@ fi
 
 if [ ! -f "$HOME/htmd/.venv/bin/activate" ]; then
 	python3 -m venv "$HOME/htmd/.venv"
-	python3 -m pip install -r "$HOME/htmd/requirements.txt"
 fi
 
 source "$HOME/htmd/.venv/bin/activate"
+python3 -m pip install -r "$HOME/htmd/requirements.txt"
 
 # Index
 python3 "$HOME/htmd/htmd.py" -t templates/index.html -o index.html
