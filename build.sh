@@ -15,6 +15,7 @@ fi
 
 if [ ! -f "$HOME/htmd/.venv/bin/activate" ]; then
 	python3 -m venv "$HOME/htmd/.venv"
+	python3 -m pip install -r "$HOME/htmd/requirements.txt"
 fi
 
 source "$HOME/htmd/.venv/bin/activate"
