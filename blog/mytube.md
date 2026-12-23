@@ -4,7 +4,7 @@ date: 2026-12-23
 description: I wanted to back up the videos I watch on YouTube and now I have an admin panel.
 ---
 
-{#AI}
+{#AI-Disclaimer}
 AI:
 This project and the following write-up was written by codex and chatgpt respectively.
 

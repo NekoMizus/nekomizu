@@ -7,7 +7,7 @@ body {
 
 a {
 	text-decoration: none;
-	color: #87ceeb;
+	color: #87CEEB;
 }
 
 header {
@@ -45,4 +45,9 @@ main a:hover {
 footer #Links {
 	display: flex;
 	justify-content: center;
+}
+
+#AI-Disclaimer {
+	background-color: #FDFD96;
+	color: #333;
 }
